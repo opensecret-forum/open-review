@@ -15,3 +15,4 @@ whether in an action of contract, tort or otherwise, arising from, out of or in 
 or the use or other dealings in the software.
 
 The above copyright notice and this permission notice shall be included in all copies or substantial portions of the software.
+License from https://github.com/kolappannathan/closed-source-license/blob/main/src/License.txt
